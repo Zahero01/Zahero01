@@ -4,7 +4,7 @@
                ********                   │ ---------------------------------------------------
             **************                │ OS: ....................................... Windows
          **#############***               │ Role: ... Electrical & Computer Engineering Student
-          ####****#*#******               │ University: .......... Technical University of Munich
+          ####****#*#******               │ University: ........ Technical University of Munich
           ***##***++*#####*               │ Location: ......................... Munich, Germany
           *#%%+++=*%#++#@%#               │
             %%###++**+++#++               │ Languages & Hobbies
