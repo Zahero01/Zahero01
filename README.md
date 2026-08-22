@@ -1,5 +1,6 @@
 ## Hi there 👋
-│ Zahero01@github
+<pre>
+                                          │ Zahero01@github
                ********                   │ ---------------------------------------------------
             **************                │ OS: ....................................... Windows
          **#############***               │ Role: ... Electrical & Computer Engineering Student
@@ -8,7 +9,7 @@
           *#%%+++=*%#++#@%#               │
             %%###++**+++#++               │ Contact
             +*+++==+===+*++               │ ---------------------------------------------------
-             ++=+**++==+*+                │ LinkedIn: ............. [linkedin.com/in/zafarullah-](https://linkedin.com/in/zafarullah-)
+             ++=+**++==+*+                │ LinkedIn: ............. linkedin.com/in/zafarullah-
               ++**++++++*                 │ Instagram: ............................. @zahero_01
                **++++****                 │
                @###****+*%#               │ GitHub Stats
@@ -21,7 +22,7 @@
    #%%#==+*+=-+-:::::::::++++=**+*%%%#    │
    %%**++#%#*+#-:::::::::##%%#+++*%%*+    │
    ++=#%+#%#*+#-:::::::::##%%#+=+**#++    │
-<!--
+</pre>
 **Zahero01/Zahero01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
